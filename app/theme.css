@@ -1,0 +1,74 @@
+/*
+ * Design system tokens — edit values here only.
+ * Components consume semantic Tailwind utilities mapped in globals.css.
+ */
+
+/* ─── Palette reference (do not use directly in components) ─── */
+:root {
+  --palette-primary-light: #2563eb;
+  --palette-primary-dark: #3b82f6;
+  --palette-secondary-light: #0ea5e9;
+  --palette-secondary-dark: #38bdf8;
+  --palette-background-light: #f8f9fa;
+  --palette-background-dark: #1a1d23;
+  --palette-surface-light: #ffffff;
+  --palette-surface-dark: #22262f;
+  --palette-sidebar-light: #f8fafc;
+  --palette-sidebar-dark: #13161c;
+  --palette-text-primary-light: #111827;
+  --palette-text-primary-dark: #f1f5f9;
+  --palette-text-secondary-light: #6b7280;
+  --palette-text-secondary-dark: #94a3b8;
+  --palette-success-light: #10b981;
+  --palette-success-dark: #34d399;
+  --palette-warning-light: #f59e0b;
+  --palette-warning-dark: #fbbf24;
+  --palette-danger-light: #ef4444;
+  --palette-danger-dark: #f87171;
+  --palette-border-light: #e5e7eb;
+  --palette-border-dark: #2e3340;
+  --palette-table-success-light: #16a34a;
+  --palette-table-success-dark: #15803d;
+  --palette-table-success-deep: #052e16;
+  --palette-table-info-light: #2563eb;
+  --palette-table-info-dark: #1d4ed8;
+  --palette-table-info-deep: #172554;
+}
+
+/* ─── Semantic tokens (light mode default) ─── */
+:root {
+  --theme-primary: var(--palette-primary-light);
+  --theme-secondary: var(--palette-secondary-light);
+  --theme-background: var(--palette-background-light);
+  --theme-surface: var(--palette-surface-light);
+  --theme-sidebar: var(--palette-sidebar-light);
+  --theme-text-primary: var(--palette-text-primary-light);
+  --theme-text-secondary: var(--palette-text-secondary-light);
+  --theme-success: var(--palette-success-light);
+  --theme-warning: var(--palette-warning-light);
+  --theme-danger: var(--palette-danger-light);
+  --theme-border: var(--palette-border-light);
+  --theme-table-success: var(--palette-table-success-light);
+  --theme-table-success-deep: var(--palette-table-success-deep);
+  --theme-table-info: var(--palette-table-info-light);
+  --theme-table-info-deep: var(--palette-table-info-deep);
+
+  --layout-header-height: 3.5rem;
+  --layout-sidebar-width: 14rem;
+}
+
+.dark {
+  --theme-primary: var(--palette-primary-dark);
+  --theme-secondary: var(--palette-secondary-dark);
+  --theme-background: var(--palette-background-dark);
+  --theme-surface: var(--palette-surface-dark);
+  --theme-sidebar: var(--palette-sidebar-dark);
+  --theme-text-primary: var(--palette-text-primary-dark);
+  --theme-text-secondary: var(--palette-text-secondary-dark);
+  --theme-success: var(--palette-success-dark);
+  --theme-warning: var(--palette-warning-dark);
+  --theme-danger: var(--palette-danger-dark);
+  --theme-border: var(--palette-border-dark);
+  --theme-table-success: var(--palette-table-success-dark);
+  --theme-table-info: var(--palette-table-info-dark);
+}
